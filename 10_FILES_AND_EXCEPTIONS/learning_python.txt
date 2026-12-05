@@ -1,0 +1,4 @@
+In Python you can read and write files.
+In Python you can use lists and loops.
+In Python you can define functions and classes.
+In Python you can replace words in strings.
