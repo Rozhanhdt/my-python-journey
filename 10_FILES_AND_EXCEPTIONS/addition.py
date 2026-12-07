@@ -1,4 +1,3 @@
-# 10-6. Addition
 # Prompts for two numbers, adds them, and handles ValueError 
 # if the user enters text instead of a number.
 
